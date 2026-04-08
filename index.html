@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Paneli</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #121212; 
+            color: #ffffff; 
+            margin: 0; 
+            padding: 20px; 
+            text-align: center; 
+        }
+        h1 { 
+            color: #03dac6; 
+            margin-bottom: 30px; 
+            font-size: 2em;
+        }
+        .video-list { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            gap: 40px; 
+        }
+        .video-item { 
+            background: #1e1e1e; 
+            padding: 20px; 
+            border-radius: 12px; 
+            width: 100%; 
+            max-width: 600px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        .video-item h2 { 
+            margin-top: 0; 
+            font-size: 1.2em; 
+            color: #e0e0e0; 
+        }
+        video { 
+            width: 100%; 
+            border-radius: 8px; 
+            background: #000; 
+        }
+        .warning {
+            color: #ffb74d;
+            font-size: 0.8em;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Videolar</h1>
+
+    <div class="video-list">
+        
+        <div class="video-item">
+            <h2>Video 1</h2>
+            <video controls controlslist="nodownload">
+                <source src="/v1" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-item">
+            <h2>Video 2</h2>
+            <video controls controlslist="nodownload">
+                <source src="/v2" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-item">
+            <h2>Video 3</h2>
+            <video controls controlslist="nodownload">
+                <source src="/v3" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-item">
+            <h2>Video 4</h2>
+            <video controls controlslist="nodownload">
+                <source src="/v4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-item">
+            <h2>Video 5</h2>
+            <div class="warning">⚠️ Bu video m3u8 formatındadır, oynatıcıda hata verebilir.</div>
+            <video controls controlslist="nodownload">
+                <source src="/v5" type="application/x-mpegURL">
+            </video>
+        </div>
+
+    </div>
+
+</body>
+</html>
